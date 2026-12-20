@@ -1,0 +1,6 @@
+{
+  "name": "FolioCV",
+  "description": "Build polished, ATS-friendly CVs and resumes with customizable templates, real-time A4 preview, AI writing tools, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
