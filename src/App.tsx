@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Minus, Plus } from 'lucide-react';
 import type { AppTab, CVDocument, TemplateId } from './types/cv';
-import { TEMPLATES, createBlankCV, createId } from './lib/presets/';
+import { TEMPLATES, createBlankCV, createId } from './lib/presets';
 import { loadWorkspace, saveWorkspace } from './lib/storage';
 import { getLocalUser, type LocalUser } from './lib/authLocal';
 import { TopBar } from './components/TopBar';
